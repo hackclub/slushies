@@ -1,6 +1,5 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { MeshStandardMaterial } from 'three';
 
 const scene = new THREE.Scene();
 
@@ -45,7 +44,7 @@ loader.load('/models/slushie.glb', (gltf) => {
     scale();
 
 }, undefined, (error) => {
-    console.error("error");
+    console.error(error);
 });
 
 window.addEventListener('resize', () => {
