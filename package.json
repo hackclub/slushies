@@ -1,23 +1,23 @@
 {
-  "name": "slushies",
-  "private": true,
-  "version": "0.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "lint": "oxlint --deny-warnings",
-    "format": "oxfmt",
-    "format:check": "oxfmt --check"
-  },
-  "devDependencies": {
-    "oxfmt": "^0.83.0",
-    "oxlint": "^1.98.0",
-    "vite": "^8.4.4"
-  },
-  "dependencies": {
-    "lenis": "^1.3.32",
-    "three": "^0.188.0"
-  }
+	"name": "slushies",
+	"private": true,
+	"version": "0.0.0",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview",
+		"lint": "oxlint --deny-warnings",
+		"format": "oxfmt",
+		"format:check": "oxfmt --check"
+	},
+	"devDependencies": {
+		"oxfmt": "^0.83.0",
+		"oxlint": "^1.98.0",
+		"vite": "^8.4.4"
+	},
+	"dependencies": {
+		"lenis": "^1.3.32",
+		"three": "^0.188.0"
+	}
 }
